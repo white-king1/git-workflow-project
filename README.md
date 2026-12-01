@@ -34,3 +34,13 @@
 ### Evidence
 ![Task 4](../screenshots/task4-conflict.png)
 This line is for the Pull Request.
+
+
+## Task 5: Remote Collaboration
+### What I did
+- Pushed local branches to GitHub.
+- Created a Pull Request from `feature/readme-update` to `main` on GitHub and successfully merged it.
+
+### Evidence
+![Task 5 Terminal](../screenshots/task5-push.png)
+![Task 5 Merged PR](../screenshots/task5-merged-pr.png)
